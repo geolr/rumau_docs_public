@@ -55,3 +55,7 @@ On-prem is more precise compared to SWEC!
 
 # BITS (Background Intelligent Transfer Service)
 may be a relevant alternative for uploading?
+
+Other:
+
+`robocopy "C:\source \\destination /copy:ATO /dcopy:AT /timfix /secfix /e` to copy the file-owners (?)
