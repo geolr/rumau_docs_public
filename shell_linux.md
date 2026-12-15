@@ -101,6 +101,8 @@ for files and folders/directories
 
 `find -type d` is for finding only *directories*
 
+`find -type l` is for finding only *symbolic links*
+
 `find -name "*.txt"` looks for patterns in name (glob), case-sensitive
 ==> without the quotes (not sure difference single vs. double) the shell would attempt to interpret *.txt
 
